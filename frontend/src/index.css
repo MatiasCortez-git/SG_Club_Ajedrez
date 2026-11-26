@@ -1,0 +1,24 @@
+/* Sobrescribiendo variables nativas de Bootstrap 5 */
+:root {
+  --bs-primary: #0055A4; /* Azul Francia Institucional */
+  --bs-primary-rgb: 0, 85, 164;
+  
+  --bs-danger: #EF4135; /* Rojo Secundario */
+  --bs-danger-rgb: 239, 65, 53;
+}
+
+/* Marca de agua sutil de la Alianza Francesa en el fondo del sistema */
+body {
+  background-color: #f8f9fa; /* Un gris muy clarito (blanco) para el fondo */
+  background-image: url('/logo-alianza.png'); /* IMPORTANTE: Leer el paso 3 */
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+  background-size: 400px;
+  opacity: 0.95;
+}
+
+/* Asegurar que las tarjetas resalten sobre la marca de agua */
+.card {
+  background-color: rgba(255, 255, 255, 0.95) !important;
+}
